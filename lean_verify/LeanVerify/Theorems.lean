@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms sepia_cuttlefish_camouflage_reentrancy_blocked
+#print axioms sepia_cuttlefish_camouflage_underpaid_rejected
+#print axioms sepia_cuttlefish_camouflage_zero_owner_rejected
+#print axioms sepia_cuttlefish_camouflage_mint_preserves_cap
+#print axioms sepia_cuttlefish_camouflage_mint_conserves_supply_diff
+end LeanVerify
